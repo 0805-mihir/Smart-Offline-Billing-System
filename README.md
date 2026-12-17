@@ -151,10 +151,6 @@ Stores sales details such as:
 - Grand Total
 - Bill Date
 
-## 📸 Project Screenshots
-
-Add your application screenshots here.
-
 ## 🔮 Future Improvements
 
 - Full offline support using Progressive Web App (PWA).
